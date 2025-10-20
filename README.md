@@ -5,7 +5,6 @@ An end-to-end data pipeline that performs ETL on a large-scale job market datase
 ## Live Demo
 
 **[View the live deployed application here]:https://live-data-analytics-app.netlify.app/**
-_(Note: Replace with your actual Netlify URL)_
 
 ---
 
@@ -50,7 +49,8 @@ This project demonstrates a complete, professional data workflow. It ingests a r
 3.  **Execute the ETL Script:**
     - Navigate to the repository's root directory in your terminal.
     - Run the script: `python backend/app.py`
-    - The clean output, `request_1_ux_companies.csv`, will be saved in the `backend/data/processed/` directory.
+    - The clean output, `request_ux_companies.csv`, will be saved in the `backend/data/processed/` directory.
+    - The output file shows a new column which has top 20 companies hiring for UI/UX designers which can also be observed in the dashboard.
 
 ---
 
