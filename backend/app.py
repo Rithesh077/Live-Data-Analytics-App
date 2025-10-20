@@ -7,7 +7,7 @@ import os
 RAW_DATA_PATH = os.path.join('data', 'raw', 'job_descriptions.csv')
 
 PROCESSED_DATA_PATH = os.path.join(
-    'data', 'processed', 'request_1_ux_companies.csv')
+    'data', 'processed', 'request_ux_companies.csv')
 
 try:
 
